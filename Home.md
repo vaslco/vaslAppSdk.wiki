@@ -57,9 +57,10 @@ sdk.SubscriberService().registerOperatorSubscriber(mobile: String) { (data, erro
                     }
 ```
 
-     -Data and error are function completions and you can name them everything you want
+* Data and error are function completions and you can name them everything you want
 
-     -Data is the result of web service.
+* Data is the result of web service
+
 
 In next step , you need to validate your phone number with activation code which sent to your phone to activate your user and get sessionId  so you need to call “validateOperatorSubscriber” method like this : 
 ```swift
@@ -80,7 +81,6 @@ In next step , you need to validate your phone number with activation code which
 ```
 
 By handling method completion you’ll receive data from web services and you need to store some critical data like sessionId into your database.
-
 
 
 
